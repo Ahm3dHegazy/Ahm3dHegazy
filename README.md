@@ -30,6 +30,9 @@ Complete e-commerce application for movie tickets — ASP.NET Core MVC, EF Core,
 ### [RoyalVilla](https://github.com/Ahm3dHegazy/RoyalVilla)
 Villa booking/management application built with ASP.NET Core.
 
+### [CartFlow — E-Commerce Platform](https://github.com/Ahm3dHegazy/ecommerce-app)
+Full-stack e-commerce platform built collaboratively by a team of 3 developers — ASP.NET Core MVC, Clean Architecture, ASP.NET Identity with Google authentication, cart, wishlist, product search and reviews, EF Core and SQL Server.
+
 ---
 
 ## 🎯 Current Focus
