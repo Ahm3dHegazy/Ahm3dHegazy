@@ -2,7 +2,7 @@
 
 ### Backend .NET Developer | ASP.NET Core · C# · SQL Server
 
-I'm a backend developer from Egypt building scalable, maintainable web applications with ASP.NET Core. I care about clean architecture, solid design, and code that's easy to grow.
+Backend developer from Egypt building RESTful APIs and database-driven web applications with ASP.NET Core, Entity Framework Core, and SQL Server. I apply Clean Architecture, CQRS, and JWT-based security, with a focus on SOLID principles and maintainable, scalable backend systems.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-abdel-samie-44b35b362/)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/201204593893)
@@ -10,38 +10,46 @@ I'm a backend developer from Egypt building scalable, maintainable web applicati
 
 ---
 
+## 🎓 Education & Training
+
+- **B.Sc. in Computer Science (Software Engineering)** — Beni Suef University, 2023–2027 · GPA 3.25/4.0
+- **ITI** — Full Stack .NET Developer Track (Ministry of Communications and Information Technology)
+- **DEPI** — Digital Egypt Pioneers Initiative, Full Stack .NET Track (2025–2026)
+
+---
+
 ## 🛠 Tech Stack
 
-**Backend:** C# · ASP.NET Core (MVC & Web API) · Entity Framework Core · ASP.NET Identity · REST APIs
-**Database:** SQL Server
-**Frontend:** HTML · CSS · JavaScript · Bootstrap
-**Tools:** Git · GitHub · Visual Studio · Postman · Docker
+**Languages:** C# · JavaScript · C++ · Python · HTML5 · CSS3
+**Backend:** ASP.NET Core Web API & MVC · RESTful APIs · JWT Authentication · ASP.NET Core Identity · Role-Based Authorization · Dependency Injection · Middleware · FluentValidation · AutoMapper · Serilog · Stripe API
+**Data & ORM:** SQL Server · Entity Framework Core (Code-First) · LINQ · T-SQL · Caching
+**Architecture:** Clean Architecture · CQRS / MediatR · SOLID · Repository & Result Patterns · OOP · Data Structures & Algorithms
+**Testing:** Unit Testing with xUnit
+**Tools:** Git · GitHub · Postman · Visual Studio · Scalar / OpenAPI
 
 ---
 
 ## 🚀 Featured Projects
 
-### [HRMS](https://github.com/Ahm3dHegazy/HRMS)
-Human Resource Management System built with ASP.NET Core and C#.
-
-### [eTickets](https://github.com/Ahm3dHegazy/eTickets)
-Complete e-commerce application for movie tickets — ASP.NET Core MVC, EF Core, SQL Server, Identity, PayPal checkout.
-
-### [RoyalVilla](https://github.com/Ahm3dHegazy/RoyalVilla)
-Villa booking/management application built with ASP.NET Core.
+### [HRMS — Human Resource Management System](https://github.com/Ahm3dHegazy/HRMS)
+RESTful HR management API built with **ASP.NET Core 10**, **Clean Architecture**, and **CQRS (MediatR)** — employees, departments, attendance, leave workflows, and public holidays. Secured with **JWT authentication** on ASP.NET Core Identity and role-based authorization (Admin, HR, Manager, Employee), with in-memory caching, the Result pattern, FluentValidation, AutoMapper, API versioning, and Scalar documentation.
 
 ### [CartFlow — E-Commerce Platform](https://github.com/Ahm3dHegazy/ecommerce-app)
-Full-stack e-commerce platform built collaboratively by a team of 3 developers — ASP.NET Core MVC, Clean Architecture, ASP.NET Identity with Google authentication, cart, wishlist, product search and reviews, EF Core and SQL Server.
+Full-stack e-commerce platform built collaboratively by a **team of 3 developers** — product catalog with filtering and search, reviews & ratings, guest and per-user shopping carts, one-click "Buy Now", **Stripe** checkout with cash-on-delivery, wishlist, and order tracking. Layered architecture with ASP.NET Core MVC, EF Core, and SQL Server.
+
+### [eTickets](https://github.com/Ahm3dHegazy/eTickets)
+Complete e-commerce application for movie tickets built with ASP.NET Core MVC, EF Core, and SQL Server.
+
+### [RoyalVilla](https://github.com/Ahm3dHegazy/RoyalVilla)
+Villa booking and management application built with ASP.NET Core.
 
 ---
 
-## 🎯 Current Focus
+## 🌱 Currently Learning
 
-- Clean Architecture & SOLID principles
-- Authentication & Authorization (Identity, JWT)
-- Caching & performance optimization
-- Docker, CI/CD, and Azure
-- System design fundamentals
+- **DevOps basics** — Docker, CI/CD pipelines, and deployment fundamentals
+- Advanced ASP.NET Core and system design
+- Caching strategies and performance optimization
 
 ---
 
