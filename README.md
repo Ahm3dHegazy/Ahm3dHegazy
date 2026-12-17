@@ -18,16 +18,35 @@ Backend developer from Egypt building RESTful APIs and database-driven web appli
 
 ---
 
-## 🛠 Tech Stack
+## ⚡ Tech Stack
 
-| Category | Skills |
-|---|---|
-| **Languages** | C# · JavaScript · C++ · Python · HTML5 · CSS3 |
-| **Backend** | ASP.NET Core Web API & MVC · RESTful APIs · JWT Authentication · ASP.NET Core Identity · Role-Based Authorization · Dependency Injection · Middleware · FluentValidation · AutoMapper · Serilog · Stripe API |
-| **Database & ORM** | SQL Server · Entity Framework Core (Code-First) · LINQ · T-SQL · Caching |
-| **Architecture** | Clean Architecture · CQRS / MediatR · SOLID Principles · Repository & Result Patterns · OOP · Data Structures & Algorithms |
-| **Testing** | Unit Testing with xUnit |
-| **Tools** | Git · GitHub · Visual Studio · Postman · Scalar / OpenAPI · Docker |
+### Backend
+
+![C#](https://img.shields.io/badge/C%23-21262D?style=flat-square) ![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-21262D?style=flat-square) ![REST APIs](https://img.shields.io/badge/REST%20APIs-21262D?style=flat-square) ![JWT](https://img.shields.io/badge/JWT-21262D?style=flat-square) ![Identity](https://img.shields.io/badge/Identity-21262D?style=flat-square) ![EF Core](https://img.shields.io/badge/EF%20Core-21262D?style=flat-square) ![MediatR](https://img.shields.io/badge/MediatR-21262D?style=flat-square) ![FluentValidation](https://img.shields.io/badge/FluentValidation-21262D?style=flat-square) ![AutoMapper](https://img.shields.io/badge/AutoMapper-21262D?style=flat-square) ![Serilog](https://img.shields.io/badge/Serilog-21262D?style=flat-square)
+
+### Frontend
+
+![HTML5](https://img.shields.io/badge/HTML5-21262D?style=flat-square) ![CSS3](https://img.shields.io/badge/CSS3-21262D?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-21262D?style=flat-square) ![Bootstrap](https://img.shields.io/badge/Bootstrap-21262D?style=flat-square) ![React (Learning)](https://img.shields.io/badge/React%20%28Learning%29-21262D?style=flat-square)
+
+### Database
+
+![SQL Server](https://img.shields.io/badge/SQL%20Server-21262D?style=flat-square) ![T-SQL](https://img.shields.io/badge/T--SQL-21262D?style=flat-square) ![LINQ](https://img.shields.io/badge/LINQ-21262D?style=flat-square) ![Caching](https://img.shields.io/badge/Caching-21262D?style=flat-square)
+
+### Architecture & Engineering
+
+![SOLID](https://img.shields.io/badge/SOLID-21262D?style=flat-square) ![Clean Architecture](https://img.shields.io/badge/Clean%20Architecture-21262D?style=flat-square) ![CQRS](https://img.shields.io/badge/CQRS-21262D?style=flat-square) ![Repository Pattern](https://img.shields.io/badge/Repository%20Pattern-21262D?style=flat-square) ![Result Pattern](https://img.shields.io/badge/Result%20Pattern-21262D?style=flat-square) ![DTOs](https://img.shields.io/badge/DTOs-21262D?style=flat-square) ![xUnit](https://img.shields.io/badge/xUnit-21262D?style=flat-square)
+
+### DevOps (Learning)
+
+![Docker](https://img.shields.io/badge/Docker-21262D?style=flat-square) ![CI/CD](https://img.shields.io/badge/CI%2FCD-21262D?style=flat-square) ![Deployment Basics](https://img.shields.io/badge/Deployment%20Basics-21262D?style=flat-square)
+
+### Tools
+
+![Git](https://img.shields.io/badge/Git-21262D?style=flat-square) ![GitHub](https://img.shields.io/badge/GitHub-21262D?style=flat-square) ![Visual Studio](https://img.shields.io/badge/Visual%20Studio-21262D?style=flat-square) ![Postman](https://img.shields.io/badge/Postman-21262D?style=flat-square) ![Scalar / OpenAPI](https://img.shields.io/badge/Scalar%20%2F%20OpenAPI-21262D?style=flat-square)
+
+### Integrations
+
+![Stripe Payments](https://img.shields.io/badge/Stripe%20Payments-21262D?style=flat-square) ![Google Authentication](https://img.shields.io/badge/Google%20Authentication-21262D?style=flat-square)
 
 ---
 
