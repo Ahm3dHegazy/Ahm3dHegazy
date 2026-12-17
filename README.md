@@ -48,8 +48,8 @@ Villa booking and management application built with ASP.NET Core.
 ## 🌱 Currently Learning
 
 - **DevOps basics** — Docker, CI/CD pipelines, and deployment fundamentals
-- Advanced ASP.NET Core and system design
-- Caching strategies and performance optimization
+- **Advanced ASP.NET Core** and system design
+- **Front-end development** with the React framework
 
 ---
 
