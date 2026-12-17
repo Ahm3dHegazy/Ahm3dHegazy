@@ -55,16 +55,8 @@ Villa booking and management application built with ASP.NET Core.
 
 ## 📫 Connect With Me
 
-<div align="center">
-
-**Open to Backend .NET opportunities, collaborations, and interesting projects — let's connect!** 🤝
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ahmed--abdelsamie77-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-abdelsamie77)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B20_120_459_3893-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/201204593893)
-[![Gmail](https://img.shields.io/badge/Gmail-abdelsamiea943%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdelsamiea943@gmail.com)
-
-📍 Egypt · 💼 Backend .NET Developer · 🎓 Beni Suef University
-
-</div>
+- LinkedIn: [ahmed-abdelsamie77](https://www.linkedin.com/in/ahmed-abdelsamie77)
+- WhatsApp: [+20 120 459 3893](https://wa.me/201204593893)
+- Email: [abdelsamiea943@gmail.com](mailto:abdelsamiea943@gmail.com)
 
 > *"First, solve the problem. Then, write the code."* — John Johnson
