@@ -1,170 +1,51 @@
-<div align="center">
-
 # Hi 👋, I'm Ahmed Abdel-Samea Hegazy
 
-### Backend .NET Developer | ASP.NET Core | C# | SQL Server
+### Backend .NET Developer | ASP.NET Core · C# · SQL Server
 
-<p>
-Passionate about building scalable backend applications, solving real-world problems, and continuously improving through hands-on projects and modern software engineering practices.
-</p>
+I'm a backend developer from Egypt building scalable, maintainable web applications with ASP.NET Core. I care about clean architecture, solid design, and code that's easy to grow.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/ahmed-abdelsamie77/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/Ahm3dHegazy">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-abdel-samie-44b35b362/)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/201204593893)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdelsamiea943@gmail.com)
 
 ---
 
-# 👨‍💻 About Me
+## 🛠 Tech Stack
 
-I'm a Backend .NET Developer from Egypt with a strong passion for software engineering and backend development.
-
-I enjoy designing clean, maintainable applications using ASP.NET Core while continuously improving my knowledge of architecture, design patterns, databases, and scalable systems.
-
-I'm always looking for opportunities to learn, build, and collaborate on meaningful projects.
-
----
-
-#  Current Focus
-
-- Building production-ready ASP.NET Core applications
-- Clean Architecture
-- SOLID Principles
-- Entity Framework Core
-- REST APIs
-- Authentication & Authorization
-- Performance Optimization
-- System Design Fundamentals
-- Docker & CI/CD
-- Cloud Technologies (Azure)
+**Backend:** C# · ASP.NET Core (MVC & Web API) · Entity Framework Core · ASP.NET Identity · REST APIs
+**Database:** SQL Server
+**Frontend:** HTML · CSS · JavaScript · Bootstrap
+**Tools:** Git · GitHub · Visual Studio · Postman · Docker
 
 ---
 
-# 🛒 Featured Project
+## 🚀 Featured Projects
 
-## CartFlow — Modern E-Commerce Platform
+### [HRMS](https://github.com/Ahm3dHegazy/HRMS)
+Human Resource Management System built with ASP.NET Core and C#.
 
-A full-featured **ASP.NET Core MVC** e-commerce application designed with scalability, clean architecture principles, and a seamless user experience in mind.
+### [eTickets](https://github.com/Ahm3dHegazy/eTickets)
+Complete e-commerce application for movie tickets — ASP.NET Core MVC, EF Core, SQL Server, Identity, PayPal checkout.
 
-🔗 **Repository:**  
-https://github.com/Ahm3dHegazy/ecommerce-app
-
-### Features
-
-- User Authentication
-- Google Authentication
-- Shopping Cart
-- Wishlist
-- Product Search
-- Product Reviews & Ratings
-- AJAX Live Search
-- Responsive UI
-- Entity Framework Core
-- SQL Server
-- ASP.NET Identity
+### [RoyalVilla](https://github.com/Ahm3dHegazy/RoyalVilla)
+Villa booking/management application built with ASP.NET Core.
 
 ---
 
-#  Tech Stack
+## 🎯 Current Focus
 
-## Backend
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio" />
-
-</p>
-
-## Frontend
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap" />
-
-</p>
-
-## Database
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=mysql" />
-
-</p>
-
-SQL Server • Entity Framework Core
-
-## Tools
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker" />
-
-</p>
+- Clean Architecture & SOLID principles
+- Authentication & Authorization (Identity, JWT)
+- Caching & performance optimization
+- Docker, CI/CD, and Azure
+- System design fundamentals
 
 ---
 
-#  Currently Learning
+## 📫 Connect With Me
 
-- ASP.NET Core Advanced
-- Clean Architecture
-- Design Patterns
-- Dependency Injection
-- Authentication & Authorization
-- Caching
-- Docker
-- Azure
-- CI/CD
-- System Design
+- LinkedIn: [ahmed-abdel-samie](https://www.linkedin.com/in/ahmed-abdel-samie-44b35b362/)
+- WhatsApp: [+20 120 459 3893](https://wa.me/201204593893)
+- Email: [abdelsamiea943@gmail.com](mailto:abdelsamiea943@gmail.com)
 
----
-
-
-# 📊 GitHub Stats
-
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Ahm3dHegazy&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ahm3dHegazy&theme=tokyo-night&hide_border=true"/>
-
-</div>
-
----
-
-
-# 📫 Connect With Me
-
-<p>
-
-<a href="https://www.linkedin.com/in/ahmed-abdelsamie77">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
-</a>
-
-<a href="https://github.com/Ahm3dHegazy">
-<img src="https://skillicons.dev/icons?i=github"/>
-</a>
-
-</p>
-
----
-
-<div align="center">
-
-### *"First, solve the problem. Then, write the code."* – John Johnson
-
-⭐ Thanks for visiting my profile!
-
-</div>
+> *"First, solve the problem. Then, write the code."* — John Johnson
