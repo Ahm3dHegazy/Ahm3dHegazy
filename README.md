@@ -12,7 +12,7 @@ Backend developer from Egypt building RESTful APIs and database-driven web appli
 
 ## 🎓 Education & Training
 
-- **B.Sc. in Computer Science (Software Engineering)** — Beni Suef University, 2023–2027 · GPA 3.25/4.0
+- **B.Sc. in Computer Science (Software Engineering)** — 2023–2027
 - **ITI** — Full Stack .NET Developer Track (Ministry of Communications and Information Technology)
 - **DEPI** — Digital Egypt Pioneers Initiative, Full Stack .NET Track (2025–2026)
 
