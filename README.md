@@ -4,7 +4,7 @@
 
 Backend developer from Egypt building RESTful APIs and database-driven web applications with ASP.NET Core, Entity Framework Core, and SQL Server. I apply Clean Architecture, CQRS, and JWT-based security, with a focus on SOLID principles and maintainable, scalable backend systems.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-abdel-samie-44b35b362/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-abdelsamie77)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/201204593893)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdelsamiea943@gmail.com)
 
@@ -55,7 +55,7 @@ Villa booking and management application built with ASP.NET Core.
 
 ## 📫 Connect With Me
 
-- LinkedIn: [ahmed-abdel-samie](https://www.linkedin.com/in/ahmed-abdel-samie-44b35b362/)
+- LinkedIn: [ahmed-abdel-samie](https://www.linkedin.com/in/ahmed-abdelsamie77)
 - WhatsApp: [+20 120 459 3893](https://wa.me/201204593893)
 - Email: [abdelsamiea943@gmail.com](mailto:abdelsamiea943@gmail.com)
 
