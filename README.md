@@ -20,31 +20,14 @@ Backend developer from Egypt building RESTful APIs and database-driven web appli
 
 ## 🛠 Tech Stack
 
-### 💻 Languages
-![C#](https://skillicons.dev/icons?i=cs) ![JavaScript](https://skillicons.dev/icons?i=js) ![C++](https://skillicons.dev/icons?i=cpp) ![Python](https://skillicons.dev/icons?i=py) ![HTML5](https://skillicons.dev/icons?i=html) ![CSS3](https://skillicons.dev/icons?i=css)
-
-C# · JavaScript · C++ · Python · HTML5 · CSS3
-
-### ⚙️ Backend
-![.NET](https://skillicons.dev/icons?i=dotnet)
-
-ASP.NET Core Web API & MVC · RESTful APIs · JWT Authentication · ASP.NET Core Identity · Role-Based Authorization · Dependency Injection · Middleware · FluentValidation · AutoMapper · Serilog · Stripe API
-
-### 🗄️ Database & ORM
-![SQL Server](https://skillicons.dev/icons?i=mysql)
-
-SQL Server · Entity Framework Core (Code-First) · LINQ · T-SQL · Caching
-
-### 🏗️ Architecture & Concepts
-Clean Architecture · CQRS / MediatR · SOLID Principles · Repository & Result Patterns · OOP · Data Structures & Algorithms
-
-### 🧪 Testing
-Unit Testing with xUnit
-
-### 🧰 Tools
-![Git](https://skillicons.dev/icons?i=git) ![GitHub](https://skillicons.dev/icons?i=github) ![Visual Studio](https://skillicons.dev/icons?i=visualstudio) ![Postman](https://skillicons.dev/icons?i=postman) ![Docker](https://skillicons.dev/icons?i=docker)
-
-Git · GitHub · Visual Studio · Postman · Scalar / OpenAPI · Docker
+| Category | Skills |
+|---|---|
+| **Languages** | C# · JavaScript · C++ · Python · HTML5 · CSS3 |
+| **Backend** | ASP.NET Core Web API & MVC · RESTful APIs · JWT Authentication · ASP.NET Core Identity · Role-Based Authorization · Dependency Injection · Middleware · FluentValidation · AutoMapper · Serilog · Stripe API |
+| **Database & ORM** | SQL Server · Entity Framework Core (Code-First) · LINQ · T-SQL · Caching |
+| **Architecture** | Clean Architecture · CQRS / MediatR · SOLID Principles · Repository & Result Patterns · OOP · Data Structures & Algorithms |
+| **Testing** | Unit Testing with xUnit |
+| **Tools** | Git · GitHub · Visual Studio · Postman · Scalar / OpenAPI · Docker |
 
 ---
 
